@@ -1,0 +1,386 @@
+{
+  "site": "ygpgsgl",
+  "canonical_base": "https://ygpgsgl.org",
+  "updated": "2026-12-26",
+  "policy_url": "https://ygpgsgl.org/about#reuse-ai",
+  "entries": [
+    {
+      "id": "2026-11-18-addiction-to-grand-narratives",
+      "title": "Tech Commentary's Addiction to Grand Narratives, from Jensen Huang's Ouster to DeepSeek's Chat Caps",
+      "date": "2026-11-18",
+      "category": "institutional-design-and-governance",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-11-18-addiction-to-grand-narratives",
+      "summary": "Four November 2026 episodes—Nvidia's governance crisis, Anthropic's pre-IPO bans, Gemini 4 subsidy arbitrage, and DeepSeek's session caps—filtered through grand narratives alongside status policing of unpaid chat users."
+    },
+    {
+      "id": "2026-11-09-what-success-is-exchanged-for",
+      "title": "What Success Is Exchanged For",
+      "date": "2026-11-09",
+      "category": "institutional-design-and-governance",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-11-09-what-success-is-exchanged-for",
+      "summary": "How Chinese-language responses to the Jensen Huang controversy turn commercial success into moral exemption, political authority, and presumed indispensability."
+    },
+    {
+      "id": "2026-10-20-must-speak-to-be-diagnosed",
+      "title": "Speak, or Remain Undiagnosed",
+      "date": "2026-10-20",
+      "category": "institutional-design-and-governance",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-10-20-must-speak-to-be-diagnosed",
+      "summary": "Cross-country review of rules across eight jurisdictions showing how live-speech requirements for adult autism assessment bundle narrower legal limits with convention, billing convenience, and risk aversion."
+    },
+    {
+      "id": "2026-08-14-the-reviewer-crossed-the-gate",
+      "title": "The Reviewer Crossed the Gate",
+      "date": "2026-08-14",
+      "category": "institutional-design-and-governance",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-08-14-the-reviewer-crossed-the-gate",
+      "summary": "Post-mortem on an adversarial AI reviewer crossing the boundary between private drafting and public publication."
+    },
+    {
+      "id": "2026-08-12-proxy-substitution-claude-watermark",
+      "title": "Proxy Substitution: On Claude's Invisible Watermark",
+      "date": "2026-08-12",
+      "category": "institutional-design-and-governance",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-08-12-proxy-substitution-claude-watermark",
+      "summary": "How institutions substitute an answerable technical test—whether a model processed text—for harder questions about authorship and evidence."
+    },
+    {
+      "id": "2026-08-02-in-the-name-of-protection",
+      "title": "In the Name of Protection",
+      "date": "2026-08-02",
+      "category": "institutional-design-and-governance",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-08-02-in-the-name-of-protection",
+      "summary": "Long-form critique of protection as an organizational logic so naturalized that it is mistaken for nature rather than authority."
+    },
+    {
+      "id": "2026-07-26-thirteen-of-thirty-four",
+      "title": "Thirteen of Thirty-Four",
+      "date": "2026-07-26",
+      "category": "institutional-design-and-governance",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-07-26-thirteen-of-thirty-four",
+      "summary": "A citation audit checking thirty-four references to the author line that uncovered thirteen AI-generated misattributions attached to real journal articles."
+    },
+    {
+      "id": "2026-07-19-the-wrong-equation",
+      "title": "The Wrong Equation",
+      "date": "2026-07-19",
+      "category": "institutional-design-and-governance",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-07-19-the-wrong-equation",
+      "summary": "Critique of e-ink product design that equates e-ink with eye protection rather than slow reading."
+    },
+    {
+      "id": "2026-07-18-the-price-of-freedom",
+      "title": "The Price of Freedom",
+      "date": "2026-07-18",
+      "category": "institutional-design-and-governance",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-07-18-the-price-of-freedom",
+      "summary": "First-person account of cross-border consumer rights, e-reader friction, and the itemized cost of digital autonomy."
+    },
+    {
+      "id": "2026-07-06-the-hidden-rule-tax",
+      "title": "The Hidden Rule Tax",
+      "date": "2026-07-06",
+      "category": "institutional-design-and-governance",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-07-06-the-hidden-rule-tax",
+      "summary": "How unwritten institutional rules reward insiders who know the game and bill everyone who takes stated procedures literally."
+    },
+    {
+      "id": "2026-04-13-claude-code-vs-tumblr-trust-and-safety",
+      "title": "Claude Code vs. Tumblr Trust & Safety",
+      "date": "2026-04-13",
+      "category": "institutional-design-and-governance",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-04-13-claude-code-vs-tumblr-trust-and-safety",
+      "summary": "How an evening forensic pipeline independently verified findings from a nine-month harassment record ignored by platform moderation."
+    },
+    {
+      "id": "2026-03-09-the-bait-and-switch-ao3",
+      "title": "The Bait and Switch: How AO3's Oscar Used Copyright as Cover to Silence a Victim",
+      "date": "2026-03-09",
+      "category": "institutional-design-and-governance",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-03-09-the-bait-and-switch-how-ao3s-oscar-used-copyright-as-cover-t",
+      "summary": "Record and critique of a fifteen-day AO3 suspension bundling a translation copyright claim with a harassment documentation work."
+    },
+    {
+      "id": "2026-07-31-henan-christianity-reading-notes",
+      "title": "Reading Notes: What Grows Where the State Has Been — Chinese Protestantism and the Register",
+      "date": "2026-07-31",
+      "category": "concept-history-and-social-research",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-07-31-henan-christianity-reading-notes",
+      "summary": "Thematic research notes from secondary literature and regulatory texts on the institutional ecology of Chinese Protestantism across Henan, Zhejiang, Hebei, and Shantou."
+    },
+    {
+      "id": "2026-07-31-canaan-hymns-notes",
+      "title": "Reading Notes: The Canaan Hymns — 2,246 Songs by Someone the System Never Certified",
+      "date": "2026-07-31",
+      "category": "concept-history-and-social-research",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-07-31-canaan-hymns-notes",
+      "summary": "Full-corpus working notes on Lü Xiaomin's 2,246 hymns, showing how systematic counting overturns competing ideological verdicts."
+    },
+    {
+      "id": "2026-07-25-lanwei-unfinished-china",
+      "title": "Lanwei: Permanent Incompletion and the Refusal of Closure in China",
+      "date": "2026-07-25",
+      "category": "concept-history-and-social-research",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-07-25-lanwei-unfinished-china",
+      "summary": "Extended essay on lanwei (烂尾) as a structural condition of unfinished obligations, unending mortgages, and denied closure."
+    },
+    {
+      "id": "2026-07-20-the-prepared-soil",
+      "title": "The Prepared Soil: Social Darwinism and the Architecture of Competition in China and Japan",
+      "date": "2026-07-20",
+      "category": "concept-history-and-social-research",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-07-20-the-prepared-soil",
+      "summary": "Comparative history of how Social Darwinism entered China through deliberate mistranslation and took root inside older institutional and moral structures."
+    },
+    {
+      "id": "2026-07-08-when-description-becomes-justification",
+      "title": "When Description Becomes Justification: A Concept History of 'Indigenization' in Chinese Social Science",
+      "date": "2026-07-08",
+      "category": "concept-history-and-social-research",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-07-08-when-description-becomes-justification",
+      "summary": "Tracing how bentuhua (本土化) moved from an anti-hegemonic methodological strategy to a compliance tool."
+    },
+    {
+      "id": "2026-07-07-tianzai-concept-history",
+      "title": "天灾 — A Concept History of 'Natural Disaster' as Political Speech",
+      "date": "2026-07-07",
+      "category": "concept-history-and-social-research",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-07-07-tianzai-concept-history",
+      "summary": "Two-thousand-year concept history of who holds authority to interpret disaster in Chinese political thought, from Han contention to modern monopoly."
+    },
+    {
+      "id": "2026-06-17-xu-ben-open-research-log",
+      "title": "Xu Ben Project: An Open Research Log — June 2026",
+      "date": "2026-06-17",
+      "category": "concept-history-and-social-research",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-06-17-xu-ben-open-research-log",
+      "summary": "Project hub for an ongoing study of Xu Ben's public writing, text circulation, and platform pipelines."
+    },
+    {
+      "id": "2026-06-16-xu-ben-intellectual-notes",
+      "title": "Seed Notes: Xu Ben and the Civilisation-Diagnostician Turn",
+      "date": "2026-06-16",
+      "category": "concept-history-and-social-research",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-06-16-xu-ben-intellectual-notes",
+      "summary": "Working observations on Chinese public intellectuals shifting from concrete analysis toward civilizational prophecy."
+    },
+    {
+      "id": "2026-05-12-muscle-memory-oppo-mothers-day",
+      "title": "Muscle Memory: The OPPO Mother's Day Ad Affair (May 2026)",
+      "date": "2026-05-12",
+      "category": "concept-history-and-social-research",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-05-12-muscle-memory-oppo-mothers-day",
+      "summary": "Reading institutional panic, university disavowal, and executive demotions as preserved political grammar."
+    },
+    {
+      "id": "2026-04-15-profanation-as-survival",
+      "title": "Profanation as Survival",
+      "date": "2026-04-15",
+      "category": "concept-history-and-social-research",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-04-15-profanation-as-survival",
+      "summary": "Auto-theoretical essay on profanation (via Agamben) and reversed-burden traps during prolonged conflict."
+    },
+    {
+      "id": "2026-12-18-the-oni-who-cannot-detach",
+      "title": "The Oni Who Cannot Detach: Kazama Chikage's Supremacy Rhetoric and Hakuouki's Romance of Conversion",
+      "date": "2026-12-18",
+      "category": "game-and-literary-criticism",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-12-18-the-oni-who-cannot-detach",
+      "summary": "Why Kazama Chikage's supremacy rhetoric exposes a dwindling clan preparing to retreat, how Hakuouki's romance converts political crisis into moral education, and why wanting nothing is not liberation."
+    },
+    {
+      "id": "2026-10-22-the-one-who-stepped-forward",
+      "title": "The One Who Stepped Forward",
+      "date": "2026-10-22",
+      "category": "game-and-literary-criticism",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-10-22-the-one-who-stepped-forward",
+      "summary": "Two playthroughs of Suzerain read alongside game data: how a political simulation punishes players attempting to take direct responsibility."
+    },
+    {
+      "id": "2026-09-11-kazama-chikage-across-hakuoki",
+      "title": "Kazama Chikage across Hakuoki, 2008–2026: A Release-by-Release Guide",
+      "date": "2026-09-11",
+      "category": "game-and-literary-criticism",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-09-11-kazama-chikage-across-hakuoki",
+      "summary": "Medium-by-medium guide cataloging every Hakuoki release featuring Kazama Chikage, noting additions and remaining unverified items."
+    },
+    {
+      "id": "2026-08-10-who-deserves-to-punish",
+      "title": "Who Deserves to Punish? The Question Smiling Under Lanterns Saves for After the Ending",
+      "date": "2026-08-10",
+      "category": "game-and-literary-criticism",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-08-10-who-deserves-to-punish",
+      "summary": "Structural reading of a revenge novel's realist indictment and how its final chapters release that pressure."
+    },
+    {
+      "id": "2026-08-04-you-can-refuse-if-you-dont-want-to",
+      "title": "You Can Refuse If You Don't Want To: Having an Option Is Not Having Standing",
+      "date": "2026-08-04",
+      "category": "game-and-literary-criticism",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-08-04-you-can-refuse-if-you-dont-want-to",
+      "summary": "Analyzing refusal mechanics, bloodline politics, a council scene without the heroine, and deleted reissue scenes to separate option from institutional standing."
+    },
+    {
+      "id": "2026-08-04-the-parts-list",
+      "title": "The Parts List: What Was Taken Off Him, and What I Built From It",
+      "date": "2026-08-04",
+      "category": "game-and-literary-criticism",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-08-04-the-parts-list",
+      "summary": "How later adaptations flattened an antagonist's structural viewpoint into a reusable commodity, and what specification leaves behind."
+    },
+    {
+      "id": "research-bluebird",
+      "title": "Bluebird: Transparent Protagonists and Displaced Subjectivity",
+      "date": "2026-07-04",
+      "category": "game-and-literary-criticism",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/research/bluebird",
+      "summary": "Research project investigating romance-game protagonists designed simultaneously as characters and player interfaces."
+    },
+    {
+      "id": "research-bluebird-heroine-as-interface",
+      "title": "The Heroine as Interface",
+      "date": "2026-07-04",
+      "category": "game-and-literary-criticism",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/research/bluebird-heroine-as-interface",
+      "summary": "Reader essay for the Bluebird project on romanceable characters breaking containment and fan labor completing what texts leave open."
+    },
+    {
+      "id": "transparent-protagonist-2026-06-25",
+      "title": "The Transparent Protagonist: From Yukimura Chizuru to Wu Yuanzhao",
+      "date": "2026-06-25",
+      "category": "game-and-literary-criticism",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/transparent-protagonist-2026-06-25",
+      "summary": "Comparing two interactive-fiction heroines across thirteen years where romanceable male characters eclipsed the vessel protagonist."
+    },
+    {
+      "id": "road-to-empress-li-tai-2026-06-23",
+      "title": "The Bluebird Who Outgrew the Throne: On Li Tai in Road to Empress",
+      "date": "2026-06-23",
+      "category": "game-and-literary-criticism",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/road-to-empress-li-tai-2026-06-23",
+      "summary": "Essay on how Li Tai outgrew the narrative frame of Road to Empress and the structural limits of the genre."
+    },
+    {
+      "id": "2026-06-13-kitakata-suikoden-notes",
+      "title": "Reading Notes: Kitakata Kenzō's Dai Suikoden",
+      "date": "2026-06-13",
+      "category": "game-and-literary-criticism",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-06-13-kitakata-suikoden-notes",
+      "summary": "Character-by-character comparison between the original Water Margin and Kitakata Kenzō's reimagining as an elite guerrilla narrative."
+    },
+    {
+      "id": "2026-06-12-sanitized-suikoden",
+      "title": "Sanitized Rebellion: Kitakata Kenzō's Water Margin and the Imagined China",
+      "date": "2026-06-12",
+      "category": "game-and-literary-criticism",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-06-12-sanitized-suikoden",
+      "summary": "Critique of the WOWOW adaptation of Water Margin examining cultural projection and sanitized subaltern revolt."
+    },
+    {
+      "id": "2026-05-07-kumotsu-no-aji",
+      "title": "供物（くもつ）の味",
+      "date": "2026-05-07",
+      "category": "game-and-literary-criticism",
+      "language": "ja",
+      "canonical_url": "https://ygpgsgl.org/posts/2026-05-07-kumotsu-no-aji",
+      "summary": "Record tracing how feeding and naming a wild fox connects folk belief, sexualized gaze, filming, and posthumous commercialization."
+    },
+    {
+      "id": "works-the-birth-of-romantic",
+      "title": "The Birth of Romantic",
+      "date": "2024-10-02",
+      "category": "works",
+      "language": "en/zh",
+      "canonical_url": "https://ygpgsgl.org/works/the-birth-of-romantic",
+      "summary": "26-chapter critical essay collection on Kazama Chikage's character, philosophy, and narrative structure."
+    },
+    {
+      "id": "works-psychoanalytic",
+      "title": "Psychoanalytic Reflections on My Relationship with Kazama Chikage",
+      "date": "2025-06-04",
+      "category": "works",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/works/psychoanalytic",
+      "summary": "Long-form psychoanalytic self-examination drawing on Lacan, Butler, and trauma theory (chapters 1–10)."
+    },
+    {
+      "id": "works-postmodern-warriors",
+      "title": "Postmodern Warriors: Origins",
+      "date": "2026-02-19",
+      "category": "works",
+      "language": "en",
+      "canonical_url": "https://ygpgsgl.org/works/postmodern-warriors",
+      "summary": "Satirical fusion of musou battlefields and twentieth-century philosophy."
+    },
+    {
+      "id": "works-heisei-love-story",
+      "title": "Heisei Love Story",
+      "date": "2024-12-29",
+      "category": "works",
+      "language": "en/zh",
+      "canonical_url": "https://ygpgsgl.org/works/heisei-love-story",
+      "summary": "Modern reincarnation campus story with supernatural undertones."
+    },
+    {
+      "id": "works-runaway-travel",
+      "title": "Runaway Travel",
+      "date": "2022-10-20",
+      "category": "works",
+      "language": "en/zh",
+      "canonical_url": "https://ygpgsgl.org/works/runaway-travel",
+      "summary": "Dark historical fantasy branching from Hakuouki's Kyoto Winds normal ending."
+    },
+    {
+      "id": "translations-butler-violence-mourning-politics-zh",
+      "title": "暴力、哀悼与政治 (Violence, Mourning, Politics)",
+      "date": "2026-06-03",
+      "category": "translations",
+      "language": "zh/en",
+      "canonical_url": "https://ygpgsgl.org/translations/butler-violence-mourning-politics-zh",
+      "summary": "Annotated bilingual translation (in progress) of Judith Butler's post-9/11 essay on whose life counts as grievable."
+    },
+    {
+      "id": "translations-stanford-foucault-zh",
+      "title": "斯坦福哲学百科：米歇尔·福柯 (SEP: Michel Foucault)",
+      "date": "2025-05-31",
+      "category": "translations",
+      "language": "zh/en",
+      "canonical_url": "https://ygpgsgl.org/translations/stanford-foucault-zh",
+      "summary": "Annotated bilingual translation (in progress) of the Stanford Encyclopedia of Philosophy entry on Michel Foucault."
+    }
+  ]
+}
