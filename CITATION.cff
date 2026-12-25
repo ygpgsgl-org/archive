@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you cite essays, concept histories, research notes, or translations from this index, please cite the canonical page on https://ygpgsgl.org/."
+title: "ygpgsgl — Public Writing & Research Archive Index"
+authors:
+  - name: "ygpgsgl"
+url: "https://ygpgsgl.org"
+repository-code: "https://github.com/ygpgsgl-org/archive"
+date-released: "2026-12-26"
