@@ -2,7 +2,7 @@
 
 Canonical archive: **[https://ygpgsgl.org/](https://ygpgsgl.org/)**
 
-This repository is a curated public index, bibliography, and citation catalog for **[ygpgsgl.org](https://ygpgsgl.org/)**—an independent archive of essays, concept histories, annotated translations, research notes, fiction, and platform-governance records.
+This repository is a curated public index, bibliography, and citation catalog for **[ygpgsgl.org](https://ygpgsgl.org/)**—an independent archive of essays, concept histories, research notes, fiction, and platform-governance records.
 
 Full texts live exclusively on their canonical pages at `ygpgsgl.org` so that readers, search engines, and citation tools always resolve to one stable source. Source code and private working drafts are not stored in this repository.
 
@@ -58,17 +58,15 @@ Full texts live exclusively on their canonical pages at `ygpgsgl.org` so that re
 | 2026-06-12 | [Sanitized Rebellion: Kitakata Kenzō's Water Margin and the Imagined China](https://ygpgsgl.org/posts/2026-06-12-sanitized-suikoden) | EN | Critique of the WOWOW adaptation of *Water Margin* examining cultural projection and sanitized subaltern revolt. |
 | 2026-05-07 | [供物（くもつ）の味](https://ygpgsgl.org/posts/2026-05-07-kumotsu-no-aji) | JA | Record tracing how feeding and naming a wild fox connects folk belief, sexualized gaze, filming, and posthumous commercialization. |
 
-## Selected Works & Annotated Translations
+## Selected Works
 
-Browse full indexes on [ygpgsgl.org/works](https://ygpgsgl.org/works) and [ygpgsgl.org/translations](https://ygpgsgl.org/translations).
+Browse the full works index on [ygpgsgl.org/works](https://ygpgsgl.org/works).
 
 - **[The Birth of Romantic](https://ygpgsgl.org/works/the-birth-of-romantic)** (2024-10-02, EN/ZH) — 26-chapter critical essay collection on Kazama Chikage's character, philosophy, and narrative structure.
 - **[Psychoanalytic Reflections on My Relationship with Kazama Chikage](https://ygpgsgl.org/works/psychoanalytic)** (2025-06-04, EN) — Long-form psychoanalytic self-examination drawing on Lacan, Butler, and trauma theory (chapters 1–10).
 - **[Postmodern Warriors: Origins](https://ygpgsgl.org/works/postmodern-warriors)** (2026-02-19, EN) — Satirical fusion of musou battlefields and twentieth-century philosophy.
 - **[Heisei Love Story](https://ygpgsgl.org/works/heisei-love-story)** (2024-12-29, EN/ZH) — Modern reincarnation campus story with supernatural undertones.
 - **[Runaway Travel](https://ygpgsgl.org/works/runaway-travel)** (2022-10-20, EN/ZH) — Dark historical fantasy branching from *Hakuouki*'s Kyoto Winds normal ending.
-- **[暴力、哀悼与政治 (*Violence, Mourning, Politics*)](https://ygpgsgl.org/translations/butler-violence-mourning-politics-zh)** (2026-06-03, ZH/EN, in progress) — Annotated bilingual translation of Judith Butler's post-9/11 essay on whose life counts as grievable.
-- **[斯坦福哲学百科：米歇尔·福柯 (SEP: Michel Foucault)](https://ygpgsgl.org/translations/stanford-foucault-zh)** (2025-05-31, ZH/EN, in progress) — Annotated bilingual translation of the Stanford Encyclopedia of Philosophy entry on Michel Foucault.
 
 ## Machine-Readable Entry Points
 
