@@ -12,6 +12,7 @@ Full texts live exclusively on their canonical pages at `ygpgsgl.org` so that re
 
 | Date | Title | Lang | Summary |
 | --- | --- | --- | --- |
+| 2026-12-26 | [Passing the Audition for Sympathy: Who Gets Seen, Who Gets Silenced, and Why Dying Would Not Help](https://ygpgsgl.org/posts/2026-12-26-passing-the-audition-for-sympathy) | EN | Tracing how public sympathy filters pain through résumés, spotless records, and surveillance footage—and how harassers weaponize distant war dead—without turning bystanders' motives into a purity trial. |
 | 2026-11-18 | [Tech Commentary's Addiction to Grand Narratives, from Jensen Huang's Ouster to DeepSeek's Chat Caps](https://ygpgsgl.org/posts/2026-11-18-addiction-to-grand-narratives) | EN | Four November 2026 episodes—Nvidia's governance crisis, Anthropic's pre-IPO bans, Gemini 4 subsidy arbitrage, and DeepSeek's session caps—filtered through grand narratives alongside status policing of unpaid chat users. |
 | 2026-11-09 | [What Success Is Exchanged For](https://ygpgsgl.org/posts/2026-11-09-what-success-is-exchanged-for) | EN | How Chinese-language responses to the Jensen Huang controversy turn commercial success into moral exemption, political authority, and presumed indispensability. |
 | 2026-10-20 | [Speak, or Remain Undiagnosed](https://ygpgsgl.org/posts/2026-10-20-must-speak-to-be-diagnosed) | EN | Cross-country review of rules across eight jurisdictions showing how live-speech requirements for adult autism assessment bundle narrower legal limits with convention, billing convenience, and risk aversion. |
