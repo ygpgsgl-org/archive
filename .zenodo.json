@@ -1,0 +1,30 @@
+{
+  "title": "ygpgsgl — Public Writing & Research Archive Index",
+  "upload_type": "publication",
+  "publication_type": "other",
+  "description": "Curated public index, bibliography, and citation catalog for ygpgsgl.org — an independent archive of essays, concept histories, research notes, fiction, and platform-governance records. Canonical full texts live on https://ygpgsgl.org/.",
+  "creators": [
+    {
+      "name": "ygpgsgl"
+    }
+  ],
+  "keywords": [
+    "archive",
+    "essays",
+    "concept history",
+    "cultural criticism",
+    "institutional design",
+    "platform governance",
+    "literary criticism",
+    "bibliography"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://ygpgsgl.org/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Canonical full texts and reuse/attribution policy: https://ygpgsgl.org/about#reuse-ai. Source code and private working drafts are not included."
+}
